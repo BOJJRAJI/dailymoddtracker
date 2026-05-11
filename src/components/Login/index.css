@@ -1,0 +1,154 @@
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-image: url('https://assets.ccbp.in/frontend/react-js/nxt-slides/monthly-emojis-bg.png');
+  background-size: cover;
+  height: 100vh;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 500px;
+  background-image: linear-gradient(
+    to bottom right,
+    rgba(114, 104, 117, 0.21),
+    rgba(117, 116, 117, 0)
+  );
+  border-radius: 27px;
+  padding: 20px;
+  box-shadow: inset 0px 0px 12px #282626, inset 4px 5px 14px #515151;
+}
+
+@media screen and (min-width: 768px) {
+  .login-form {
+    max-width: 450px;
+    padding: 48px;
+  }
+}
+
+.login-website-logo {
+  width: 98px;
+  margin-bottom: 24px;
+}
+
+.input-container {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  margin-top: 24px;
+}
+
+.input-label {
+  color: #ffffff;
+  font-family: 'Roboto';
+  font-weight: 700;
+  font-size: 12px;
+  line-height: 1.4;
+  margin-bottom: 0px;
+}
+
+.input-field {
+  font-size: 14px;
+  height: 40px;
+  border: 1px solid #d7dfe9;
+  background-color: #343243;
+  color: #ffffff;
+  border-radius: 20px;
+  margin-top: 5px;
+  padding: 8px 16px 8px 16px;
+  outline: none;
+}
+
+.password-input-field {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 14px;
+  height: 40px;
+  border: 1px solid #d7dfe9;
+  background-color: #343243;
+  color: #ffffff;
+  border-radius: 20px;
+  margin-top: 5px;
+  padding: 8px 16px 8px 16px;
+  outline: none;
+}
+
+.password-visibility-button {
+  border: none;
+  background-color: transparent;
+  cursor: pointer;
+}
+
+.password-input {
+  border: none;
+  outline: none;
+  background-color: #343243;
+}
+
+.checkbox-input-container {
+  display: flex;
+  width: 100%;
+  margin-top: 10px;
+  align-items: center;
+}
+
+.checkbox-input {
+  height: 16px;
+  width: 16px;
+}
+
+.show-password-label {
+  color: #ffffff;
+  font-family: 'inter';
+  font-size: 14px;
+  line-height: 1.7;
+  margin: 0px;
+  margin-left: 5px;
+}
+
+.login-button {
+  color: #000000;
+  background-color: #ffbe38;
+  font-family: 'Roboto';
+  font-weight: bold;
+  font-size: 14px;
+  height: 40px;
+  width: 100%;
+  border-radius: 8px;
+  border: none;
+  margin-top: 24px;
+  margin-bottom: 16px;
+  outline: none;
+  cursor: pointer;
+}
+
+@media screen and (min-width: 768px) {
+  .login-button {
+    margin-top: 32px;
+    margin-bottom: 0px;
+  }
+}
+
+.error-message {
+  align-self: start;
+  color: #ff0b37;
+  font-family: 'Roboto';
+  font-size: 12px;
+  line-height: 1.33;
+  margin-top: 3px;
+  margin-bottom: 0px;
+}
+
+.login-heading {
+  color: #ffffff;
+  font-size: 24px;
+  font-family: 'Inter';
+  font-weight: 700;
+  margin: 0px;
+  text-align: center;
+}

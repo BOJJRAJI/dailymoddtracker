@@ -1,0 +1,39 @@
+.emoji-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 80px;
+  margin-bottom: 16px;
+  list-style-type: none;
+}
+
+.emoji-button {
+  background: transparent;
+  border: none;
+  padding: 0;
+  outline: none;
+  cursor: pointer;
+}
+
+.emoji-name {
+  color: #ffffff;
+  font-family: 'Roboto';
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 16px;
+}
+
+.emoji-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 40px;
+}
+
+.emoji-image {
+  width: 32px;
+}
+
+.highlight-image {
+  width: 46px;
+}

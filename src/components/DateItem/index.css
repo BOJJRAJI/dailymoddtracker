@@ -1,0 +1,74 @@
+.date-item {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+  list-style-type: none;
+}
+
+.date-button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #343243;
+  width: 45px;
+  height: 30px;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+  cursor: pointer;
+}
+
+@media screen and (min-width: 992px) {
+  .date-button {
+    width: 52px;
+    height: 34px;
+  }
+}
+
+@media screen and (min-width: 1200px) {
+  .date-button {
+    width: 66px;
+    height: 37px;
+  }
+}
+
+.date-text {
+  color: #ffffff;
+  font-family: 'Roboto';
+  font-size: 14px;
+  padding-right: 3px;
+}
+
+@media screen and (min-width: 992px) {
+  .date-text {
+    font-size: 16px;
+    padding-right: 5px;
+  }
+}
+
+@media screen and (min-width: 1200px) {
+  .date-text {
+    font-size: 18px;
+    padding-right: 10px;
+  }
+}
+
+.date-emoji {
+  width: 18px;
+  height: 18px;
+}
+
+@media screen and (min-width: 992px) {
+  .date-emoji {
+    width: 20px;
+    height: 20px;
+  }
+}
+
+@media screen and (min-width: 1200px) {
+  .date-emoji {
+    width: 24px;
+    height: 24px;
+  }
+}
